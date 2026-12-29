@@ -1,6 +1,10 @@
 # 🛒 Zepto Inventory Data Analysis | SQL Project
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/SQL-MySQL-blue?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-MySQL-blue?style=for-the-badge\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Data%20Analysis-Project-green?style=for-the-badge](https://img.shields.io/badge/Data%20Analysis-Project-green?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-Completed-success?style=for-the-badge](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-MySQL-blue?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data_Analytics-Project-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" />
+</p>
 
 ## 📌 Project Overview
 
@@ -8,26 +12,27 @@ This project focuses on analyzing Zepto's inventory dataset using **MySQL** to u
 
 The project involves importing raw inventory data from Kaggle, performing data exploration and cleaning, and writing SQL queries to answer real-world business questions.
 
-The ultimate goal is to understand inventory patterns and generate insights that can support better pricing and inventory management decisions.
+The main objective is to understand inventory patterns and generate insights that can support better pricing and inventory management decisions.
 
 ## 🎯 Project Objectives
 
 - Explore and understand the Zepto inventory dataset.
-- Identify missing values and repeated product records.
+- Identify missing values and repeated product names.
 - Detect and remove invalid pricing records.
 - Analyze product discounts and stock availability.
 - Calculate estimated inventory value across product categories.
-- Identify valuable business insights using SQL.
+- Analyze product weight and price per gram.
+- Extract meaningful business insights using SQL.
 
 ## 🛠️ Tools & Technologies
 
-| Tool            | Purpose                                 |
-| :-------------- | :-------------------------------------- |
-| MySQL           | Database management and analysis        |
-| MySQL Workbench | SQL development environment             |
-| SQL             | Data exploration, cleaning and analysis |
-| Kaggle          | Dataset source                          |
-| Git & GitHub    | Version control and project hosting     |
+| Tool | Purpose |
+|---|---|
+| MySQL | Database management and analysis |
+| MySQL Workbench | SQL development environment |
+| SQL | Data exploration, cleaning and analysis |
+| Kaggle | Dataset source |
+| Git & GitHub | Version control and project hosting |
 
 ## 📂 Dataset Description
 
@@ -52,16 +57,14 @@ The dataset contains product-level inventory information, including:
 4. Imported the CSV dataset into MySQL Workbench.
 5. Performed initial data exploration.
 6. Checked for NULL values and repeated product names.
-7. Identified records with zero MRP and removed invalid zero-MRP records.
-8. Converted price values into rupees.
+7. Identified products with zero MRP and removed zero-MRP records.
+8. Converted price values from paise into rupees.
 9. Developed SQL queries to solve business-related questions.
 10. Analyzed inventory, pricing, discounts and product categories.
 
 ## 🔍 SQL Analysis & Business Insights
 
-The project covers three major areas:
-
-### 1. Data Exploration
+### 1️⃣ Data Exploration
 
 - Counted the total number of records.
 - Retrieved sample records from the dataset.
@@ -70,43 +73,43 @@ The project covers three major areas:
 - Analyzed in-stock and out-of-stock products.
 - Identified product names appearing multiple times.
 
-### 2. Data Cleaning
+### 2️⃣ Data Cleaning
 
 - Identified products with zero MRP or discounted selling price.
 - Removed records with zero MRP.
 - Converted price values from paise into rupees.
 - Prepared the dataset for further analysis.
 
-### 3. Business Insights
+### 3️⃣ Business Insights
 
-| No. | Business Question                                                           | SQL Concepts              |
-| :-: | :-------------------------------------------------------------------------- | :------------------------ |
-|  01 | What are the top 10 best-value products based on discount percentage?       | DISTINCT, ORDER BY, LIMIT |
-|  02 | Which high-MRP products are currently out of stock?                         | WHERE, AND                |
-|  03 | What is the estimated inventory value for each category?                    | SUM, GROUP BY             |
-|  04 | Which products have MRP above ₹500 and discount below 10%?                  | WHERE                     |
-|  05 | Which 5 categories offer the highest average discount?                      | AVG, GROUP BY             |
-|  06 | What is the price per gram for products weighing at least 100g?             | ROUND, Calculations       |
-|  07 | How can products be classified into low, medium and bulk weight categories? | CASE WHEN                 |
-|  08 | What is the total inventory weight per category?                            | SUM, GROUP BY             |
+| No. | Business Question | SQL Concepts |
+|:---:|---|---|
+| 01 | What are the top 10 products based on discount percentage? | DISTINCT, ORDER BY, LIMIT |
+| 02 | Which high-MRP products are currently out of stock? | WHERE, AND |
+| 03 | What is the estimated inventory value for each category? | SUM, GROUP BY |
+| 04 | Which products have MRP above ₹500 and discount below 10%? | WHERE |
+| 05 | Which 5 categories offer the highest average discount? | AVG, GROUP BY |
+| 06 | What is the price per gram for products weighing at least 100g? | ROUND, Calculations |
+| 07 | How can products be classified into low, medium and bulk weight categories? | CASE WHEN |
+| 08 | What is the total inventory weight per category? | SUM, GROUP BY |
 
 ## 📸 Project Screenshots
 
 ### 1. Database & Table Creation
 
-
+![Database and Table Creation](screenshots/Data.png)
 
 ### 2. Data Exploration
 
-
+![Data Exploration](screenshots/Data%20Exploration.png)
 
 ### 3. Data Cleaning & Transformation
 
-
+![Data Cleaning and Transformation](screenshots/Data%20Cleaning%20and%20Transformation.png)
 
 ### 4. Business Insights
 
-
+![Business Insights](screenshots/Business_Insight.png)
 
 ## 💡 Key Learnings
 
@@ -136,11 +139,15 @@ Zepto-Inventory-Analysis_SQL/
 
 ## 👩‍💻 Author
 
-**Ishita Gujarathi**
+### Ishita Gujarathi
 
-🎓 Data Analyst
+🎓 Aspiring Data Analyst
 
-**Skills:** SQL | MySQL | Excel | Data Analytics
+**Technical Skills:** SQL | MySQL | Excel | Data Analytics
+
+**Project:** Zepto Inventory Data Analysis
+
+---
 
 ## Project Status
 Completed ✅
