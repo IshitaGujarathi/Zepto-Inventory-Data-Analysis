@@ -95,7 +95,7 @@ The dataset contains product-level inventory information, including:
 
 ## 📸 Project Screenshots
 
-### 1. Database & Table Creation
+### 1. Data
 
 ![Data](screenshots/Data.png)
 
