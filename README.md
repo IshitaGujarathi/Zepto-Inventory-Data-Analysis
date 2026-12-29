@@ -86,16 +86,16 @@ The dataset contains product-level inventory information, including:
 ## 📸 Project Screenshots
 
 ### Database & Table Creation
-![Database Creation](screenshots/database.png)
+![Data](screenshots/Data.png)
 
 ### Data Exploration
-![Data Exploration](screenshots/data_exploration.png)
+![Data Exploration](screenshots/Data_Exploration.png)
 
 ### Data Cleaning
-![Data Cleaning](screenshots/data_cleaning.png)
+![Data Cleaning](screenshots/Data_cleaning and Transformation.png)
 
 ### Business Insights
-![Business Insights](screenshots/business_insights.png)
+![Business Insights](screenshots/Business_Insight.png)
 
 ## 📚 Key Learnings
 
