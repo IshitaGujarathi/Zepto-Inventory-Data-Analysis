@@ -141,7 +141,7 @@ Zepto-Inventory-Analysis_SQL/
 
 ### Ishita Gujarathi
 
-🎓 Aspiring Data Analyst
+🎓Data Analyst
 
 **Technical Skills:** SQL | MySQL | Excel | Data Analytics
 
