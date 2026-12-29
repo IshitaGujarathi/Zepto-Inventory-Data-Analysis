@@ -97,7 +97,7 @@ The dataset contains product-level inventory information, including:
 
 ### 1. Database & Table Creation
 
-![Database and Table Creation](screenshots/Data.png)
+![Data](screenshots/Data.png)
 
 ### 2. Data Exploration
 
