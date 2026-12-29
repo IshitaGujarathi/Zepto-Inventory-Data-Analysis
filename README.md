@@ -89,10 +89,10 @@ The dataset contains product-level inventory information, including:
 ![Data](screenshots/Data.png)
 
 ### Data Exploration
-![Data Exploration](screenshots/Data_Exploration.png)
+![Data Exploration](screenshots/Data Exploration.png)
 
 ### Data Cleaning
-![Data Cleaning](screenshots/Data_cleaning and Transformation.png)
+![Data Cleaning](screenshots/Data Cleaning and Transformation.png)
 
 ### Business Insights
 ![Business Insights](screenshots/Business_Insight.png)
