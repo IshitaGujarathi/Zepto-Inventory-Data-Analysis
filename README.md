@@ -112,5 +112,5 @@ The dataset contains product-level inventory information, including:
 Aspiring Data Analyst | SQL | Excel | Data Analytics
 
 ---
-
-⭐ If you find this project useful, feel free to explore the SQL queries and share your feedback!
+## Project Status
+Completed ✅
